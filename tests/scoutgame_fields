@@ -1,0 +1,163 @@
+[
+  {
+    "id": 239249732,
+    "name": "Title",
+    "data_type": "title",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUQ",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249733,
+    "name": "Assignees",
+    "data_type": "assignees",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUU",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249734,
+    "name": "Status",
+    "data_type": "single_select",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-27T12:31:03Z",
+    "node_id": "PVTSSF_lADOAn88J84BIo_wzg5CqUY",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5",
+    "options": [
+      {
+        "id": "f75ad846",
+        "name": {
+          "raw": "Todo",
+          "html": "Todo"
+        },
+        "description": {
+          "raw": "This item hasn't been started",
+          "html": "This item hasn't been started"
+        },
+        "color": "GREEN"
+      },
+      {
+        "id": "47fc9ee4",
+        "name": {
+          "raw": "In Progress",
+          "html": "In Progress"
+        },
+        "description": {
+          "raw": "This is actively being worked on",
+          "html": "This is actively being worked on"
+        },
+        "color": "YELLOW"
+      },
+      {
+        "id": "2bec2712",
+        "name": {
+          "raw": "In Review",
+          "html": "In Review"
+        },
+        "description": {
+          "raw": "",
+          "html": ""
+        },
+        "color": "PINK"
+      },
+      {
+        "id": "98236657",
+        "name": {
+          "raw": "Deploy and Verify",
+          "html": "Deploy and Verify"
+        },
+        "description": {
+          "raw": "This ticket is ready for testing on dev environment and should be deployed to production after.",
+          "html": "This ticket is ready for testing on dev environment and should be deployed to production after."
+        },
+        "color": "BLUE"
+      },
+      {
+        "id": "2f269478",
+        "name": {
+          "raw": "Done",
+          "html": "Done"
+        },
+        "description": {
+          "raw": "This ticket is completed and verified in production",
+          "html": "This ticket is completed and verified in production"
+        },
+        "color": "PURPLE"
+      }
+    ]
+  },
+  {
+    "id": 239249735,
+    "name": "Labels",
+    "data_type": "labels",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUc",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249736,
+    "name": "Linked pull requests",
+    "data_type": "linked_pull_requests",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUg",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249737,
+    "name": "Milestone",
+    "data_type": "milestone",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUk",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249738,
+    "name": "Repository",
+    "data_type": "repository",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUo",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249739,
+    "name": "Type",
+    "data_type": "issue_type",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUs",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249740,
+    "name": "Reviewers",
+    "data_type": "reviewers",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqUw",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249741,
+    "name": "Parent issue",
+    "data_type": "parent_issue",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqU0",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  },
+  {
+    "id": 239249742,
+    "name": "Sub-issues progress",
+    "data_type": "sub_issues_progress",
+    "created_at": "2025-11-20T14:36:45Z",
+    "updated_at": "2025-11-20T14:36:45Z",
+    "node_id": "PVTF_lADOAn88J84BIo_wzg5CqU4",
+    "project_url": "https://api.github.com/orgs/GoodDollar/projectsV2/5"
+  }
+]

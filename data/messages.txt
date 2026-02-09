@@ -1,0 +1,19 @@
+🧩 GoodDollar Bounties — Open for Pickup
+Updated: Feb 9, 2026
+
+🟢 Basic — $25 / 250,000 G$
+#611 Fix: Claim disabled message
+🔗 https://github.com/GoodDollar/GoodProtocolUI/issues/611
+
+🔴 Mythic — $350 / 3,500,000 G$
+#23 Superfluid Streaming SDK (Celo + Base)
+🔗 https://github.com/GoodDollar/GoodSDKs/issues/23
+
+🔵 Common — $50 / 500,000 G$
+#27 Bug: Savings widget does not verify allowance for spending G$
+🔗 https://github.com/GoodDollar/GoodSDKs/issues/27
+
+🔵 Common — $50 / 500,000 G$
+#619 Feat: Integrate ubeswap savings widget
+🔗 https://github.com/GoodDollar/GoodProtocolUI/issues/619
+

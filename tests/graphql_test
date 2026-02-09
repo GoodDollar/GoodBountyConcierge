@@ -1,0 +1,403 @@
+{
+  "data": {
+    "organization": {
+      "projectV2": {
+        "items": {
+          "nodes": [
+            {
+              "content": {
+                "number": 251,
+                "title": "Micro bridge: UI/UX bugs",
+                "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/251"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Progress"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 203,
+                "title": "Feat: add UI support for GoodDollar message passing bridge",
+                "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/203"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Progress"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 307,
+                "title": "GoodCollective pools should support BulkAdd members",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/307"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Review"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 10,
+                "title": "Add Farcaster support for the identity flow",
+                "url": "https://github.com/GoodDollar/GoodSDKs/issues/10"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Review"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 228,
+                "title": "Feature: manage user tasks",
+                "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/228"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Review"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 280,
+                "title": "Feature: Manage community pool UI",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/280"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 593,
+                "title": "[Feat] Integrate with reown appkit",
+                "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/593"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Done"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 11,
+                "title": "User should top his wallet by calling the Faucet contract itself",
+                "url": "https://github.com/GoodDollar/GoodSDKs/issues/11"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Done"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 483,
+                "title": "Implement \"Buy G$\"",
+                "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/483"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "In Review"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 308,
+                "title": "Pool Members should be able to join pools and claim their rewards",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/308"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 287,
+                "title": "[Epic] - Community Pools",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/287"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Todo"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 221,
+                "title": "Wallet Detail - Action Summary & Action Logs for stewards",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/221"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 231,
+                "title": "Create Community Pools",
+                "url": "https://github.com/GoodDollar/GoodCollective/issues/231"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 576,
+                "title": "Bug: Uniswap widget shows error when high price-impact",
+                "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/576"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 224,
+                "title": "Add Social Share after first claim",
+                "url": "https://github.com/GoodDollar/GoodWeb3-Mono/issues/224"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Done"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 6,
+                "title": "Citizen SDK main readme doesnt direct to the claim sdk",
+                "url": "https://github.com/GoodDollar/GoodSDKs/issues/6"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Done"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 17,
+                "title": "Add savings widget",
+                "url": "https://github.com/GoodDollar/GoodSDKs/issues/17"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Deploy and Verify"
+                  },
+                  {}
+                ]
+              }
+            },
+            {
+              "content": {
+                "number": 611,
+                "title": "Fix: Claim disabled message",
+                "url": "https://github.com/GoodDollar/GoodProtocolUI/issues/611"
+              },
+              "fieldValues": {
+                "nodes": [
+                  {},
+                  {},
+                  {
+                    "field": {
+                      "name": "Status"
+                    },
+                    "name": "Todo"
+                  },
+                  {}
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

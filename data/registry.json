@@ -1,0 +1,184 @@
+{
+  "kv": {
+    "I_kwDOHdLU986ZWhEG": {
+      "status": "In Progress",
+      "title": "Feat: add UI support for GoodDollar message passing bridge",
+      "labels": [
+        "GoodBounties - Legendary"
+      ]
+    },
+    "I_kwDONw0rrs7msGIG": {
+      "status": "In Progress",
+      "title": "Refactor: support connected accounts for claiming flow",
+      "labels": [
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDOFMeP087ozyMQ": {
+      "status": "In Progress",
+      "title": "Bug: connecting to a previous connected wallet",
+      "labels": [
+        "bug",
+        "P1 - High Priority",
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDOHdLU987mr6fX": {
+      "status": "Deploy and Verify",
+      "title": "Refactor: support connected wallets",
+      "labels": [
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDONw0rrs7DT-rX": {
+      "status": "In Progress",
+      "title": "Add Farcaster support for the identity flow",
+      "labels": [
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDOFMeP0851BvhG": {
+      "status": "In Review",
+      "title": "Implement \"Buy G$\"",
+      "labels": [
+        "GoodBounties - Rare"
+      ]
+    },
+    "I_kwDOJyTXGc6pZ-rq": {
+      "status": "In Progress",
+      "title": "[Epic] - Community Pools",
+      "labels": [
+        "Epic"
+      ]
+    },
+    "I_kwDOHdLU987PLyQm": {
+      "status": "In Progress",
+      "title": "Micro bridge: UI/UX bugs",
+      "labels": [
+        "bug",
+        "GoodBounties - Basic"
+      ]
+    },
+    "I_kwDOHdLU986k8pR7": {
+      "status": "In Progress",
+      "title": "Feature: manage user tasks",
+      "labels": [
+        "GoodBounties - Rare"
+      ]
+    },
+    "I_kwDOJyTXGc7YYhlQ": {
+      "status": "In Review",
+      "title": "GoodCollective pools should support BulkAdd members",
+      "labels": [
+        "GoodBounties - Epic"
+      ]
+    },
+    "I_kwDOJyTXGc6lSknp": {
+      "status": "Deploy and Verify",
+      "title": "Feature: Manage community pool UI",
+      "labels": [
+        "GoodBounties - Mythic"
+      ]
+    },
+    "I_kwDOFMeP086pYgVg": {
+      "status": "Done",
+      "title": "[Feat] Integrate with reown appkit",
+      "labels": [
+        "GoodBounties - Epic"
+      ]
+    },
+    "I_kwDONw0rrs7DiidH": {
+      "status": "Done",
+      "title": "User should top his wallet by calling the Faucet contract itself",
+      "labels": []
+    },
+    "I_kwDOJyTXGc7ZkN_V": {
+      "status": "Deploy and Verify",
+      "title": "Pool Members should be able to join pools and claim their rewards",
+      "labels": [
+        "GoodBounties - Rare"
+      ]
+    },
+    "I_kwDOJyTXGc6UUnUX": {
+      "status": "Deploy and Verify",
+      "title": "Wallet Detail - Action Summary & Action Logs for stewards",
+      "labels": [
+        "GoodBounties - Rare"
+      ]
+    },
+    "I_kwDOJyTXGc6cPtAl": {
+      "status": "Deploy and Verify",
+      "title": "Create Community Pools",
+      "labels": [
+        "GoodBounties - Legendary"
+      ]
+    },
+    "I_kwDOFMeP086c1imO": {
+      "status": "Deploy and Verify",
+      "title": "Bug: Uniswap widget shows error when high price-impact",
+      "labels": [
+        "bug",
+        "P2 - Medium Priority",
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDOHdLU986kkex9": {
+      "status": "Done",
+      "title": "Add Social Share after first claim",
+      "labels": []
+    },
+    "I_kwDONw0rrs6-Tm8W": {
+      "status": "Done",
+      "title": "Citizen SDK main readme doesnt direct to the claim sdk",
+      "labels": [
+        "documentation"
+      ]
+    },
+    "I_kwDONw0rrs7IELyy": {
+      "status": "Deploy and Verify",
+      "title": "Add savings widget",
+      "labels": [
+        "GoodBounties - Epic"
+      ]
+    },
+    "I_kwDOFMeP087VwAMr": {
+      "status": "Ready-For-Assignment",
+      "title": "Fix: Claim disabled message",
+      "labels": [
+        "bug",
+        "GoodBounties - Basic"
+      ]
+    },
+    "I_kwDOFMeP087b8CtF": {
+      "status": "In Progress",
+      "title": "Bug: claim button appears clickable while loading claim data",
+      "labels": [
+        "bug",
+        "good first issue",
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDONw0rrs7dLr-H": {
+      "status": "Ready-For-Assignment",
+      "title": "Superfluid Streaming SDK (Celo + Base)",
+      "labels": [
+        "GoodBounties - Mythic"
+      ]
+    },
+    "I_kwDONw0rrs7pNAs2": {
+      "status": "Ready-For-Assignment",
+      "title": "Bug: Savings widget does not verify allowance for spending G$",
+      "labels": [
+        "bug",
+        "GoodBounties - Common"
+      ]
+    },
+    "I_kwDOFMeP087pNEuP": {
+      "status": "Ready-For-Assignment",
+      "title": "Feat: Integrate ubeswap savings widget",
+      "labels": [
+        "GoodBounties - Common"
+      ]
+    }
+  }
+}

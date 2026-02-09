@@ -1,0 +1,16 @@
+{
+  "name": "bountyconcierge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "kanban_check.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "author": "",
+  "license": "ISC",
+  "packageManager": "yarn@4.12.0"
+}
